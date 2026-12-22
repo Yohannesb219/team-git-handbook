@@ -8,6 +8,7 @@ The main ethical principles in Software Engineering include:
 For example, common well  being and general well fare.
 
 2. Honesty and Integrity: Software engineers should be truthful about their skills, experience, and the quality of their work. They should not provide false information, hide mistakes, or make misleading promises to clients and users.
+For example, reporting bugs, being truthful about progress, accurate documentation and acknowledging others work. 
 
 3. Privacy and Confidentiality: Engineers must protect users' personal information and confidential data. They should not access, share, or misuse private information without proper authorization.
 
