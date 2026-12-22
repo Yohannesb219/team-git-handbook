@@ -26,3 +26,8 @@ Software developers should consider safety when designing and developing softwar
 ## 6. Conclusion
 
 In conclusion, software has important positive and negative effects on the economy, society, and the environment. It improves productivity, communication, education, and environmental monitoring. At the same time, it can create financial risks, social challenges, and environmental problems. Therefore, software engineers have a responsibility to develop reliable, secure, and environmentally friendly software that benefits people and society.
+
+## 7. References
+
+1. Sommerville, I. (2016). Software Engineering (10th ed.). Pearson.
+2. Pressman, R. S., and Maxim, B. R. (2020). Software Engineering: A Practitioner's Approach. McGraw-Hill.
