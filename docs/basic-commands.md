@@ -14,7 +14,10 @@ Software has changed how people communicate, learn, work, and access information
 
 ## 4. Environmental Impact of Software Safety
 
-Software affects the environment both directly and indirectly. It helps improve environmental protection through systems that monitor pollution, manage energy consumption, and support weather forecasting. For example, smart energy management software helps buildings reduce unnecessary electricity use. However, running large computer systems and data centers requires electricity and cooling resources. The production and disposal of electronic devices also contribute to electronic waste. Software engineers should consider energy efficiency and environmental sustainability when designing software systems.
+Software affects the environment both directly and indirectly. It helps improve environmental protection through systems that monitor pollution, manage energy consumption, and support weather forecasting. For example, smart energy management software helps buildings reduce unnecessary electricity use. However, running large computer systems and data centers requires electricity and cooling resources. The production and disposal of electronic devices also contribute to electronic waste. Software engineers should consider energy efficiency and environmental sustainability when designing software systems. For example, software used in smart homes can automatically
+control lighting and heating systems. This helps reduce
+unnecessary energy consumption and protects the environment.
+
 
 ## 5. Conclusion
 
