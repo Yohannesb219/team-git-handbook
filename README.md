@@ -2,6 +2,7 @@
 
 intro to software assignment
 
-## Team member
+## Team Members
 
-- Yohanes Alemnew Ets1766/18-Contributor
+- Yohanes Alemnew (Ets1766/18) - Member 2 (Contributor)
+- Yokabd Mulugeta (ETS1782/18) - Contributor
