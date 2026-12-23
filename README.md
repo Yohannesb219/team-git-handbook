@@ -1,5 +1,8 @@
+ # team-git-handbook
+intro to software assignment
+## Team member
+ 
+Name: Yokabd Mulugeta -Contributor
+ID:ETS1782/18
 
-## Team Members
 
-- Yohannes Akinaw – Contributor
-- yohannesbelay Name – Maintainer
