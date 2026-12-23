@@ -81,4 +81,23 @@ A university offers a Software Engineering degree program. An authorized accredi
 
 
 Software professionalism promotes responsible behavior, technical competence, and ethical decision-making among software engineers. Accreditation helps ensure that educational programs provide quality education and prepare students for professional careers. Both contribute to improving the quality and reliability of the software engineering profession.
+## 5. Practical Professional Responsibilities
+
+
+
+Software professionals should:
+
+
+
+\- Follow established engineering standards.
+
+\- Protect user data and privacy.
+
+\- Test software before releasing it.
+
+\- Report security problems honestly.
+
+\- Continue improving their professional skills.
+
+
 
