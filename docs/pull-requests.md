@@ -22,3 +22,4 @@ For example, common well  being and general well fare.
 In general, the Code of Ethics and Professional Conduct plays an important role in Software Engineering because it promotes honesty, responsibility, professionalism, and trust. By following these ethical principles, software engineers can develop safe, reliable, and beneficial software while protecting the rights and interests of society.
 
 Software engineers should avoid developing systems that intentionally manipulate, discriminate against, exploit, or harm individuals or communities.
+Contributor:Yokabd Mulugeta ID:ETS1782/18
