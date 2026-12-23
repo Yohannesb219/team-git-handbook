@@ -4,4 +4,4 @@ intro to software assignment
 
 # Team member
 
-Yohanes Alemnew-contributor
+- Yohanes Alemnew (Ets1766/18) -Contributor
