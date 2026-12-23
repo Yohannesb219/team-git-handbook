@@ -1,4 +1,5 @@
 # team-git-handbook
 intro to software assignment
-## team member
-Yonas Ketema - contributor
+## Team member
+Yonas Ketema
+ID ETS 1787/18
