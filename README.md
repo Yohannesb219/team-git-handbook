@@ -1,8 +1,8 @@
- # team-git-handbook
+# team-git-handbook
+
 intro to software assignment
-## Team member
- 
-Name: Yokabd Mulugeta -Contributor
-ID:ETS1782/18
 
+## Team Members
 
+- Yohanes Alemnew (Ets1766/18) - Member 2 (Contributor)
+- Yokabd Mulugeta (ETS1782/18) - Contributor
